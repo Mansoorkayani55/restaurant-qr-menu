@@ -130,5 +130,27 @@ topBtn.addEventListener("click", () => {
     }
 
 });
-git add .
-git commit -m "Initial commit"
+// =======================
+// MOBILE MENU
+// =======================
+
+const menuBtn = document.querySelector(".menu-btn");
+const navLinks = document.querySelector(".nav-links");
+
+menuBtn.addEventListener("click", () => {
+
+    navLinks.classList.toggle("active");
+
+});
+
+// Link click hote hi menu band ho jaye
+
+document.querySelectorAll(".nav-links a").forEach(link=>{
+
+    link.addEventListener("click",()=>{
+
+        navLinks.classList.remove("active");
+
+    });
+
+});
